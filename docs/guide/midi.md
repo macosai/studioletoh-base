@@ -41,7 +41,7 @@ reaper.Undo_EndBlock2(0, "Transpose MIDI notes", -1)
 - `MIDI_GetNote` returns eight values. Capture them in order and check `retval` first.
 - Pass `noSort = true` while editing several notes, then call `MIDI_Sort(take)` once when the loop ends.
 - Note positions are PPQ relative to the take. Convert seconds with `MIDI_GetPPQPosFromProjTime`.
-- Wrap MIDI edits in `Undo_BeginBlock()` and `Undo_EndBlock2(0, "description", -1)`.
+- Wrap MIDI edits in `Undo_BeginBlock()` and `Undo_EndBlock2`, as the snippet above does.
 
 ## Minimal example
 

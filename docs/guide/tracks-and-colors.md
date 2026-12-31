@@ -25,7 +25,7 @@ Pass `0` as `proj` to use the active project, and `0` as the track index to reac
 
 ## Pitfalls
 
-- Without the `0x1000000` bit, `I_CUSTOMCOLOR` is saved but the track keeps its default color.
+- Without `0x1000000` added to the color, `I_CUSTOMCOLOR` is saved but the track keeps its default color.
 - Check `GetTrackColor` for `0` before calling `ColorFromNative`. With no custom color there is nothing to split.
 - String getters return two values, `retval` and the string. Capture both.
 - Color changes belong in an undo block with `Undo_BeginBlock()` and `Undo_EndBlock2(0, "Set track color", -1)`, and the arrange view needs `UpdateArrange()` to show them.

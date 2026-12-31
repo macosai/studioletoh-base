@@ -15,7 +15,7 @@ Run a callback on REAPER's loop for a few ticks, and collect input with a dialog
 
 `reaper.defer(fn)` queues `fn` for REAPER's main loop. The script keeps running only while `fn` calls `reaper.defer` again; return without calling it and the script ends. Each callback runs on the same script instance, so locals such as `ticks_left` keep their values between calls.
 
-`time_precise()` returns seconds, which makes it a fit for checking elapsed time between callbacks. A deferred script does not create an undo point when it ends; if it changes the project, call `Undo_BeginBlock()` and `Undo_EndBlock2` as usual.
+`time_precise()` returns seconds, so subtracting two calls measures the time between callbacks. A deferred script does not create an undo point when it ends; if it changes the project, call `Undo_BeginBlock()` and `Undo_EndBlock2` as usual.
 
 `GetUserInputs` takes a title, a field count, comma-separated captions, and comma-separated defaults. It returns `retval, values_csv`: `retval` is `false` when the user cancels, and the values come back as one comma-separated string.
 

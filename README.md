@@ -22,7 +22,7 @@ Nine pages, one task each. A page lists the native `reaper.*` functions for the 
 
 ## Reading reascripthelp.html
 
-REAPER ships its API reference as an HTML file, and it is the source this guide cites.
+REAPER generates its API reference as an HTML file, and it is the source this guide cites.
 
 - Run the action `ReaScript: Open ReaScript documentation (html)...` to open it.
 - The Lua view opens by default. The links at the top switch between all, C/C++, EEL2, Lua, and Python.

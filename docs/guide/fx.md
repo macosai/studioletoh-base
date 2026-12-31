@@ -22,7 +22,7 @@ FX and parameter indexes start at 0, so FX 0 is the first FX in the chain and pa
 
 String getters return `retval, buf` in Lua. Pass an empty string for the buffer argument and read the second return value.
 
-Set a parameter inside an undo block so one Ctrl+Z restores it:
+Set a parameter inside an undo block so a single Ctrl+Z undoes the change:
 
 ```
 reaper.Undo_BeginBlock()

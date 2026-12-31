@@ -27,7 +27,7 @@ REAPER generates its API reference as an HTML file. Run the action `ReaScript: O
 
 Search with the browser's find function using the function name. API functions use anchors such as `#Master_GetTempo`, and Lua built-ins use `#lua_defer`. Extensions installed in REAPER add their own entries to the same file, so this guide cites native `reaper.*` functions only.
 
-A Lua signature reads left to right:
+A Lua line in the documentation puts return values to the left of `=`:
 
 - Values on the left of `=` are return values. Several names mean several return values; for example, `TrackFX_GetParam` returns the value, the minimum, and the maximum.
 - Functions that return a string return `retval, buf`. In Lua the string comes back as the second value, and you do not pass a buffer argument.
