@@ -61,6 +61,9 @@ Modules: `letoh.base.timing`, `letoh.base.db`, `letoh.base.color`, `letoh.base.r
 
 The finished tools are separate products. Their source, installers, and manuals are not in this repository.
 
+![Studio LETOH tools running in REAPER](docs/tools-in-reaper.webp)
+_The Studio LETOH tools running in one REAPER session._
+
 - [HueGuide](https://store.letoh.jp/b/hueguide) and [HueGuide Free](https://store.letoh.jp/b/hueguide-free)
 - [Palette](https://store.letoh.jp/b/palette)
 - [Scribe](https://store.letoh.jp/b/scribe)
