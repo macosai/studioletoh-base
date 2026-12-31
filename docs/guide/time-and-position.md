@@ -23,7 +23,7 @@ REAPER keeps positions in three forms: seconds, beats (quarter notes), and forma
 ## Pitfalls
 
 - Items have no beat field. Read `D_POSITION` in seconds and convert it with `TimeMap2_timeToBeats` when you need beats.
-- Assign all five return values from `TimeMap2_timeToBeats`, even if you only use one; otherwise `fullbeats` is `nil`.
+- `fullbeats` is the fourth return value, so assign at least four values to reach it. Keeping only the first leaves `fullbeats` as `nil`.
 - Measure indexes from `TimeMap2_timeToBeats` start at 0, while the ruler shows measures starting at 1.
 - Mode `-1` changes with the project time format setting, so its output differs between projects.
 

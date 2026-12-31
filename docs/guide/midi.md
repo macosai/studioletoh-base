@@ -37,7 +37,7 @@ reaper.Undo_EndBlock2(0, "Transpose MIDI notes", -1)
 
 ## Pitfalls
 
-- `MIDI_CountEvts` returns false as its first value even on some valid MIDI takes. Use `TakeIsMIDI` to check the take type.
+- `MIDI_CountEvts` returns `0` as its first value on a valid MIDI take with no events. Do not use that value to check the take type; call `TakeIsMIDI` instead.
 - `MIDI_GetNote` returns eight values. Capture them in order and check `retval` first.
 - Pass `noSort = true` while editing several notes, then call `MIDI_Sort(take)` once when the loop ends.
 - Note positions are PPQ relative to the take. Convert seconds with `MIDI_GetPPQPosFromProjTime`.

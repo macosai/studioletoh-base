@@ -6,21 +6,21 @@ List the FX on the selected track and read the first parameters of the first FX.
 
 ## Functions
 
-| Function                                                       | What it does                                                    |
-| -------------------------------------------------------------- | --------------------------------------------------------------- |
-| `reaper.TrackFX_GetCount(track)`                               | Returns the number of FX in the track FX chain.                 |
-| `reaper.TrackFX_GetFXName(track, fx, buf)`                     | Returns `retval, name` for the FX at an index.                  |
-| `reaper.TrackFX_GetNumParams(track, fx)`                       | Returns the number of parameters on an FX.                      |
-| `reaper.TrackFX_GetParam(track, fx, param)`                    | Returns the value, minimum, and maximum on the plug-in's scale. |
-| `reaper.TrackFX_GetParamNormalized(track, fx, param)`          | Returns the value from 0 to 1.                                  |
-| `reaper.TrackFX_SetParam(track, fx, param, val)`               | Sets the value on the plug-in's scale.                          |
-| `reaper.TrackFX_SetParamNormalized(track, fx, param, val)`     | Sets the value from 0 to 1.                                     |
-| `reaper.TrackFX_GetParamName(track, fx, param, buf)`           | Returns `retval, name` for a parameter.                         |
-| `reaper.TrackFX_GetFormattedParamValue(track, fx, param, buf)` | Returns `retval, value` as the text shown in REAPER.            |
+| Function                                                   | What it does                                                    |
+| ---------------------------------------------------------- | --------------------------------------------------------------- |
+| `reaper.TrackFX_GetCount(track)`                           | Returns the number of FX in the track FX chain.                 |
+| `reaper.TrackFX_GetFXName(track, fx)`                      | Returns `retval, name` for the FX at an index.                  |
+| `reaper.TrackFX_GetNumParams(track, fx)`                   | Returns the number of parameters on an FX.                      |
+| `reaper.TrackFX_GetParam(track, fx, param)`                | Returns the value, minimum, and maximum on the plug-in's scale. |
+| `reaper.TrackFX_GetParamNormalized(track, fx, param)`      | Returns the value from 0 to 1.                                  |
+| `reaper.TrackFX_SetParam(track, fx, param, val)`           | Sets the value on the plug-in's scale.                          |
+| `reaper.TrackFX_SetParamNormalized(track, fx, param, val)` | Sets the value from 0 to 1.                                     |
+| `reaper.TrackFX_GetParamName(track, fx, param)`            | Returns `retval, name` for a parameter.                         |
+| `reaper.TrackFX_GetFormattedParamValue(track, fx, param)`  | Returns `retval, value` as the text shown in REAPER.            |
 
 FX and parameter indexes start at 0, so FX 0 is the first FX in the chain and parameter 0 is the first slider. `TrackFX_GetParam` returns three values: the current value, the minimum, and the maximum, all on the plug-in's own scale. Normalized values always run from 0 to 1.
 
-String getters return `retval, buf` in Lua. Pass an empty string for the buffer argument and read the second return value.
+`TrackFX_GetFXName`, `TrackFX_GetParamName`, and `TrackFX_GetFormattedParamValue` return `retval` and the string as two values, with no buffer argument. Read the second return value.
 
 Set a parameter inside an undo block so a single Ctrl+Z undoes the change:
 

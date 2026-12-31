@@ -16,7 +16,7 @@ List the media items in a project and inspect the active take of each one.
 | `reaper.GetMediaItemInfo_Value(item, parmname)`     | Reads item fields such as `D_POSITION` and `D_LENGTH`.              |
 | `reaper.GetMediaItemTakeInfo_Value(take, parmname)` | Reads take fields such as `D_STARTOFFS`, `D_PLAYRATE`, and `D_VOL`. |
 | `reaper.GetMediaItemTake_Source(take)`              | Returns the media source behind a take.                             |
-| `reaper.GetMediaSourceType(source)`                 | Returns the source type name, such as `WAVE` or `MIDI`.             |
+| `reaper.GetMediaSourceType(source)`                 | Returns the source type name, such as `WAV` or `MIDI`.              |
 
 Item and take indexes start at 0. `D_POSITION` and `D_LENGTH` are seconds. On a take, `D_STARTOFFS` is the source offset in seconds, `D_PLAYRATE` is the playback rate, and `D_VOL` is the take volume.
 

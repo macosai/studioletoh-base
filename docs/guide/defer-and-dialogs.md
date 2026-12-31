@@ -6,12 +6,12 @@ Run a callback on REAPER's loop for a few ticks, and collect input with a dialog
 
 ## Functions
 
-| Function                                                            | What it does                                                   |
-| ------------------------------------------------------------------- | -------------------------------------------------------------- |
-| `reaper.defer(fn)`                                                  | Schedules `fn` to run on a later loop pass.                    |
-| `reaper.time_precise()`                                             | Returns a high-resolution time in seconds for interval checks. |
-| `reaper.GetUserInputs(title, num_inputs, captions_csv, return_csv)` | Shows a text input dialog and returns `retval, values_csv`.    |
-| `reaper.ShowMessageBox(text, title, type)`                          | Shows a message box and returns the button number.             |
+| Function                                                             | What it does                                                   |
+| -------------------------------------------------------------------- | -------------------------------------------------------------- |
+| `reaper.defer(fn)`                                                   | Schedules `fn` to run on a later loop pass.                    |
+| `reaper.time_precise()`                                              | Returns a high-resolution time in seconds for interval checks. |
+| `reaper.GetUserInputs(title, num_inputs, captions_csv, retvals_csv)` | Shows a text input dialog and returns `retval, values_csv`.    |
+| `reaper.ShowMessageBox(text, title, type)`                           | Shows a message box and returns the button number.             |
 
 `reaper.defer(fn)` queues `fn` for REAPER's main loop. The script keeps running only while `fn` calls `reaper.defer` again; return without calling it and the script ends. Each callback runs on the same script instance, so locals such as `ticks_left` keep their values between calls.
 

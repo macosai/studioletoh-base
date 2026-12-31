@@ -30,7 +30,7 @@ Search with the browser's find function using the function name. API functions u
 A Lua line in the documentation puts return values to the left of `=`:
 
 - Values on the left of `=` are return values. Several names mean several return values; for example, `TrackFX_GetParam` returns the value, the minimum, and the maximum.
-- Functions that return a string return `retval, buf`. In Lua the string comes back as the second value, and you do not pass a buffer argument.
+- String results come back as return values. Many getters return `retval, buf` without taking a buffer argument; others, such as `format_timestr_pos(tpos, buf, modeoverride)`, take one. Check the Lua line for each function.
 - `optional` arguments can be left out.
 - `ReaProject proj` takes `0` for the active project.
 
