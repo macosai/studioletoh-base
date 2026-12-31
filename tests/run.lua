@@ -62,6 +62,7 @@ end
 
 local modules = {
   "test_version",
+  "test_guide_snippets",
   "test_timing",
   "test_db",
   "test_color",
